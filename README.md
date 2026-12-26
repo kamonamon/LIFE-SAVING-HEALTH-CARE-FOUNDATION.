@@ -22,7 +22,7 @@ API routes:
 
 Set all merchant credentials in server-side environment variables; never commit .env.local. Payment collection is intentionally disabled until RELWORX_ENABLED=true and an API key and business account number are supplied.
 
-**The gateway is implemented but not approved or tested with real Relworx credentials.** Do not launch without merchant authorization, a live controlled test, correct business account permissions, agreement on transaction fees, owner-approved policies, and robust financial reconciliation.
+**The gateway is implemented but not approved or tested with real Relworx credentials.** Do not launch without merchant authorization, a live controlled test, correct business account permissions, agreement on transaction fees, owner-approved policies, and robust financial reconciliation
 
 ### Hosting warning: Relworx authorized IP addresses
 Relworx may require API Authorized IPs to include the backend server's outbound address. Standard Vercel Functions use dynamic outbound IPs. If this restriction applies to the merchant account, discuss approved IP settings with Relworx, or use stable-egress backend hosting/appropriate Vercel networking. Simply adding API keys may not be sufficient. See https://payments.relworx.com/docs/FAQs/No%20Authorized%20IP%20Access/ and https://vercel.com/academy/optimize-your-vercel-account/backend-egress
